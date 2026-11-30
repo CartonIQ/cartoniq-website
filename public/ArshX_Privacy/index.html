@@ -6,7 +6,7 @@
     <title>Privacy Policy - ArshX Offline AI</title>
     <style>
         :root { --bg: #0a0a0a; --card: #151515; --text: #e0e0e0; --muted: #9ca3af; --accent: #ff0033; --border: #333333; }
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.7; padding: 20px; max-width: 850px; margin: 0 auto; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.7; padding: 20px; max-width: 900px; margin: 0 auto; }
         .container { background-color: var(--card); padding: 40px; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 10px 30px rgba(0,0,0,0.8); }
         h1 { color: #ffffff; border-bottom: 2px solid var(--accent); padding-bottom: 10px; margin-bottom: 20px; font-size: 2em; }
         h2 { color: var(--accent); margin-top: 35px; font-size: 1.3em; border-bottom: 1px solid #2a2a2a; padding-bottom: 5px; }
@@ -17,84 +17,133 @@
         code { background-color: #2a2a2a; padding: 2px 6px; border-radius: 4px; color: #f8f8f2; font-family: monospace; font-size: 0.9em; }
         a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--border); }
+        th { background-color: #1f1f1f; color: #ffffff; font-weight: bold; }
+        td { color: var(--muted); }
         .footer { margin-top: 50px; text-align: center; font-size: 0.9em; color: #666; border-top: 1px solid var(--border); padding-top: 20px; }
         .highlight-box { background-color: rgba(255, 0, 51, 0.1); border-left: 4px solid var(--accent); padding: 15px; margin: 20px 0; border-radius: 4px; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Privacy Policy for ArshX Offline AI</h1>
-        <p><strong>Last Updated:</strong> December 2026</p>
-        <p>ArshX Offline AI ("the App", "we", "us") is developed by <strong>Mohd Arsh / CartonIQ</strong>. This Privacy Policy explains how your data is handled when you use our application. We are committed to absolute data privacy and a 100% offline-first experience.</p>
+        <h1>ArshX Offline AI: Privacy Policy</h1>
+        <p><strong>App:</strong> ArshX Offline AI (package com.arshx.assistant)<br>
+        <strong>Developer:</strong> Mohd Arsh, trading as CartoniQ<br>
+        <strong>Website:</strong> <a href="https://cartoniq.runs-at.dev">https://cartoniq.runs-at.dev</a><br>
+        <strong>Contact:</strong> <a href="mailto:cartoniq.business@gmail.com">cartoniq.business@gmail.com</a><br>
+        <strong>Effective date:</strong> 30 November 2026<br>
+        <strong>Applies to app version:</strong> 2.5.2 and later</p>
 
-        <div class="highlight-box">
-            <strong>Core Privacy Guarantee:</strong> ArshX Offline AI does not collect, transmit, sell, or share your personal data, chat history, or documents with any external servers. All AI processing happens locally on your device.
-        </div>
-
-        <h2>1. Information Collection and Use</h2>
-        <p>ArshX is designed to function entirely on your local hardware.</p>
+        <h2>1. Short version</h2>
         <ul>
-            <li><strong>No Accounts:</strong> We do not require you to create an account, provide an email, or share any personal identifiers.</li>
-            <li><strong>No Analytics:</strong> We do not use Google Analytics, Firebase, or any third-party tracking SDKs. We do not track your usage behavior.</li>
-            <li><strong>AI Processing:</strong> All prompts, conversations, and document queries are processed locally using the <code>llama.cpp</code> engine on your device's CPU.</li>
+            <li>ArshX runs the AI on your phone. Your chats are not sent to any server.</li>
+            <li>We (the developer) collect no personal data. There is no account, no analytics, no advertising, no tracking and no crash-reporting service.</li>
+            <li>The app uses the internet only when you start a model download.</li>
+            <li>You can delete everything the app stores at any time with Settings → Delete My Data.</li>
         </ul>
 
-        <h2>2. Local Data Storage & Encryption</h2>
-        <p>Any data generated within the app is stored strictly on your device:</p>
+        <h2>2. Who we are</h2>
+        <p>ArshX Offline AI is made by Mohd Arsh (CartoniQ). In this policy "we", "us" and "the developer" mean Mohd Arsh / CartoniQ. For any privacy question, write to <a href="mailto:cartoniq.business@gmail.com">cartoniq.business@gmail.com</a>.</p>
+
+        <h2>3. What data the app stores on your phone</h2>
+        <p>All of this stays on your device. None of it is uploaded by the app.</p>
+        <table>
+            <tr><th>Data</th><th>Where it is kept</th><th>Encrypted?</th></tr>
+            <tr><td>Chats and messages</td><td>App database on your phone</td><td>Yes. The database is encrypted (SQLCipher). The key is protected by the Android Keystore.</td></tr>
+            <tr><td>Memories ("Learn from me")</td><td>Same encrypted database</td><td>Yes</td></tr>
+            <tr><td>Text passages from files you add in "My files"</td><td>Same encrypted database</td><td>Yes</td></tr>
+            <tr><td>Saved prompts, personalities, folders, tags</td><td>Same encrypted database</td><td>Yes</td></tr>
+            <tr><td>Settings (theme, palette, text size, switches)</td><td>App settings storage</td><td>No</td></tr>
+            <tr><td>List of models you downloaded or imported, and permission to read the model files you chose</td><td>App storage</td><td>No</td></tr>
+            <tr><td>Optional "resume" files that make reopening a chat faster</td><td>App storage</td><td>No. Off by default. They can contain parts of a chat.</td></tr>
+            <tr><td>Short crash note (app version, error text) if the app closes unexpectedly</td><td>App storage on your phone</td><td>No. It contains no chats. It is only emailed if you press the button yourself.</td></tr>
+        </table>
+        <p>Model files (.gguf) are large files that you download or pick yourself. They are stored where you put them or in the app's storage. They are not encrypted.</p>
+
+        <h2>4. What we collect</h2>
+        <p>Nothing. The developer receives no data from the app. We run no servers that store your chats, files, memories or settings. We do not use analytics tools, advertising IDs, crash-reporting services or tracking tools.</p>
+
+        <h2>5. Internet use</h2>
+        <p>The app has the Android internet permission for one purpose: downloading AI models that you choose to download.</p>
+        <p>When you tap Download on a model, the app asks huggingface.co for that model file. Hugging Face (a third party) can see your IP address and request details, like any website you visit. Please read Hugging Face's own privacy policy.</p>
+        <p>No chat text, memory, file content or personal data is sent in that request.</p>
+        <p>Strict Offline Mode (in Settings) switches model downloads off completely.</p>
+        <p>Check for Updates and Rate do not contact our servers. They only open the app's page on Google Play. Google Play is run by Google and has its own privacy policy.</p>
+        <p>Chatting with the AI needs no internet once you have a model.</p>
+
+        <h2>6. Permissions the app asks for, and why</h2>
+        <table>
+            <tr><th>Permission</th><th>Why</th><th>When</th></tr>
+            <tr><td>Internet</td><td>Download a model you choose</td><td>Only when you start a download</td></tr>
+            <tr><td>Microphone</td><td>Voice input (talk instead of type)</td><td>Only when you use the mic button</td></tr>
+            <tr><td>Read calendar</td><td>Optional daily briefing from your calendar events</td><td>Only if you allow it and use Briefing</td></tr>
+            <tr><td>Set alarm</td><td>Set an alarm you ask for</td><td>Only after you confirm</td></tr>
+            <tr><td>Biometric</td><td>Optional fingerprint / face lock for the app</td><td>Only if you turn the lock on</td></tr>
+        </table>
+        <p>You can refuse or remove any permission in your phone's settings. The app still works for chatting. Only the related feature stops. Files you pick (models, documents) are opened through Android's file picker, so the app only reads the files you choose.</p>
+
+        <h2>7. Voice and speech</h2>
+        <p>Voice input uses your phone's speech recognition service (for example Google's). Depending on your phone and whether an offline language pack is installed, audio may be processed by that service's provider. That is outside the app's control and is covered by that provider's policy. Spoken replies use your phone's text-to-speech engine. ArshX does not record, save or upload your audio. In Strict Offline Mode, only on-device voice recognition is used.</p>
+
+        <h2>8. Memory feature</h2>
+        <p>"Learn from me" can suggest facts to remember about you (for example your name or preferences). It always asks before saving. It does not pick up sensitive topics by itself, such as health, religion, politics, money or contact details. You can see, edit and delete memories at any time. Memories stay in the encrypted database on your phone.</p>
+
+        <h2>9. Files and documents ("My files")</h2>
+        <p>When you add a document (text, Markdown, CSV, JSON, HTML or a simple PDF), the app cuts it into passages on your phone and stores them in the encrypted database. When you ask a question, the best matching passages are given to the model on your phone. Nothing is uploaded. Scanned PDFs and PDFs with special fonts cannot be read.</p>
+
+        <h2>10. Backups, exports and sharing</h2>
+        <p><strong>Backup:</strong> you can create a backup file. It is plain readable text unless you protect it with a passphrase. If you forget the passphrase, we cannot recover it.<br>
+        <strong>Export:</strong> you can export a chat as PDF or Markdown. Exports are normal files and are not encrypted.<br>
+        <strong>Share, email and bug-report buttons:</strong> these open your own apps (for example your email app). Nothing is sent until you press send there. A bug-report email contains the app version, Android version, device model and model settings. It never contains your chats.<br>
+        <strong>Report an AI answer:</strong> opens your email app with the reason and, only if you leave it ticked, that one reply. The app has no reporting server.<br>
+        <strong>Delete My Data</strong> does not delete files you exported, backed up, or shared to other places. Please delete those yourself.</p>
+
+        <h2>11. Security</h2>
         <ul>
-            <li><strong>Chat History & Memories:</strong> Stored locally in an encrypted SQLite database (SQLCipher).</li>
-            <li><strong>Encryption Keys:</strong> Secured by the Android Keystore system (KeyVault). The keys never exist in plain text.</li>
-            <li><strong>Imported Documents:</strong> Files you import for "Chat with Documents" are processed locally and are never uploaded to the cloud.</li>
-            <li><strong>Biometric Lock:</strong> If enabled, the app uses Android's local biometric authentication to restrict access.</li>
+            <li>Encrypted chat database (SQLCipher) with a key protected by the Android Keystore.</li>
+            <li>Optional app lock with fingerprint or biometrics.</li>
+            <li>Screen privacy option that blocks screenshots and the recent-apps preview.</li>
+            <li>Resume files are off by default.</li>
+            <li>Backups can be protected with a passphrase.</li>
         </ul>
+        <p>No system is perfectly secure. Not encrypted: settings, optional resume files, exports, backups without a passphrase, and model files. The app lock does not protect a rooted or infected phone. If your phone is unlocked and someone else uses it, they can use the app unless you turn on the app lock.</p>
 
-        <h2>3. Permissions We Request</h2>
-        <p>To function properly, the app requests the following device permissions:</p>
+        <h2>12. Your control and your rights</h2>
+        <p>You can, at any time:</p>
         <ul>
-            <li><strong>Microphone:</strong> Used exclusively for the Voice Input feature. Audio is processed locally on-device for speech-to-text. No audio recordings are saved or transmitted.</li>
-            <li><strong>Storage/Files:</strong> Used to allow you to import custom AI models (GGUF files) and documents (PDFs, TXT, CSV) into the app.</li>
-            <li><strong>Internet:</strong> Used only for downloading AI models from the internet (when you explicitly choose to) and checking for app updates.</li>
+            <li>Read, edit and delete memories.</li>
+            <li>Delete any chat, or all chats.</li>
+            <li>Delete your files and passages from "My files".</li>
+            <li>Use Settings → Delete My Data to erase everything the app stores on your phone.</li>
+            <li>Uninstall the app, which removes its data from your phone.</li>
         </ul>
+        <p>Because we hold no copy of your data, we cannot access, correct or delete it for you. You hold it all on your own phone. If you still have a privacy request or question, write to <a href="mailto:cartoniq.business@gmail.com">cartoniq.business@gmail.com</a>.</p>
 
-        <h2>4. Network Usage & Strict Offline Mode</h2>
-        <p>ArshX is an offline-first application. The internet permission is strictly used for:</p>
-        <ul>
-            <li>Downloading AI models (GGUF files) from trusted external repositories (e.g., HuggingFace) directly to your device.</li>
-            <li>Fetching a small JSON file to check for app updates.</li>
-        </ul>
-        <p><strong>Strict Offline Mode:</strong> If you enable "Strict Offline Mode" in the settings, the app blocks all network requests entirely, guaranteeing 100% offline operation.</p>
+        <h2>13. Children</h2>
+        <p>ArshX is a general-purpose AI tool. It is not designed for young children and we do not knowingly collect data from children (we collect no data from anyone). A parent or guardian should supervise use. AI answers can be wrong or inappropriate.</p>
 
-        <h2>5. Third-Party Services & AI Models</h2>
-        <p>The App allows you to import or download open-source AI models (e.g., Qwen, Llama). These models are independent software components. The developer of ArshX does not control, track, or receive data from these models. When downloading models directly, you may be subject to the privacy policies of the hosting platforms (like HuggingFace).</p>
+        <h2>14. AI answers</h2>
+        <p>Answers come from a small AI model running on your phone. They can be wrong, incomplete or out of date. Please do not rely on them for medical, legal, financial or safety decisions. See the AI Disclaimer in the app.</p>
 
-        <h2>6. AI Disclaimer & Limitations</h2>
-        <p>ArshX uses small language models (1.5B to 3B parameters) that run locally. These models have limitations compared to cloud-based AI.</p>
-        <ul>
-            <li><strong>Accuracy:</strong> The AI may generate incorrect, biased, or hallucinated information.</li>
-            <li><strong>No Professional Advice:</strong> The AI's output does not constitute medical, legal, financial, or professional advice.</li>
-            <li><strong>Safety:</strong> We do not moderate AI outputs. User discretion is advised when interacting with the AI.</li>
-        </ul>
+        <h2>15. Third-party services</h2>
+        <table>
+            <tr><th>Third party</th><th>When</th><th>Their policy</th></tr>
+            <tr><td>Hugging Face (huggingface.co)</td><td>When you download a model</td><td>Hugging Face privacy policy</td></tr>
+            <tr><td>Google Play</td><td>When you tap Check for Updates or Rate, and when you install or update the app</td><td>Google privacy policy</td></tr>
+            <tr><td>Your phone's speech service</td><td>When you use voice input</td><td>The provider's policy</td></tr>
+            <tr><td>Your email app</td><td>When you use Share, Contact or Report buttons</td><td>Your email provider's policy</td></tr>
+        </table>
+        <p>AI models are made by other companies and have their own licences. See Licenses in the app.</p>
 
-        <h2>7. Data Retention & Deletion</h2>
-        <p>You have complete control over your data. You can delete individual messages, clear entire chats, or use the <strong>"Delete My Data"</strong> option in the settings. Uninstalling the app will permanently delete the local database and any cached data (excluding external model files you downloaded).</p>
+        <h2>16. Changes to this policy</h2>
+        <p>If this policy changes, we will update it in the app and on this website, and change the effective date above.</p>
 
-        <h2>8. Children’s Privacy</h2>
-        <p>These Services do not address anyone under the age of 13 (or 18 in some jurisdictions). We do not knowingly collect personally identifiable information from children. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us.</p>
-
-        <h2>9. Changes to This Privacy Policy</h2>
-        <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
-
-        <h2>10. Contact Us</h2>
-        <p>If you have any questions, security concerns, or suggestions about this Privacy Policy, do not hesitate to contact us at:</p>
-        <ul>
-            <li><strong>Email:</strong> <a href="mailto:cartoniq.business@gmail.com">cartoniq.business@gmail.com</a></li>
-            <li><strong>Developer:</strong> Mohd Arsh</li>
-            <li><strong>Entity:</strong> CartonIQ</li>
-        </ul>
+        <h2>17. Contact</h2>
+        <p>Mohd Arsh (CartoniQ)<br>Email: <a href="mailto:cartoniq.business@gmail.com">cartoniq.business@gmail.com</a><br>Website: <a href="https://cartoniq.runs-at.dev">https://cartoniq.runs-at.dev</a></p>
 
         <div class="footer">
-            &copy; 2026 CartonIQ. All rights reserved.<br>
-            ArshX Offline AI - Privacy-respecting. Quietly premium.
+            &copy; CartoniQ · Mohd Arsh
         </div>
     </div>
 </body>
