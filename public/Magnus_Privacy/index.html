@@ -10,48 +10,116 @@
         h1 { border-bottom: 3px solid #D84315; padding-bottom: 0.5rem; font-size: 2.2rem; }
         h2 { border-bottom: 1px solid #E0DCD3; padding-bottom: 0.3rem; font-size: 1.4rem; margin-top: 2rem; }
         .container { background: #FFFFFF; padding: 2.5rem; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.04); border: 1px solid #E8E2D8; }
-        a { color: #D84315; text-decoration: none; font-weight: 500; }
+        a { color: #D84315; text-decoration: none; font-weight: 500; word-break: break-all; }
         a:hover { text-decoration: underline; }
         .short-summary { background: #FBE9E7; padding: 1.2rem; border-left: 5px solid #D84315; border-radius: 6px; font-weight: 500; margin: 1.5rem 0; color: #4E342E; }
         ul { padding-left: 1.5rem; margin-bottom: 1rem; }
-        li { margin-bottom: 0.4rem; }
+        li { margin-bottom: 0.5rem; }
+        table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.95rem; }
+        th, td { padding: 0.8rem; text-align: left; border-bottom: 1px solid #EAE5DC; }
+        th { background: #F4F1EA; color: #4E342E; font-weight: bold; }
         .footer { margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; border-top: 1px solid #EAE5DC; padding-top: 1.5rem; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>MAGNUS Privacy Policy</h1>
-        <p><strong>App:</strong> MAGNUS (Android) &middot; <strong>Provider:</strong> CartoniQ &middot; <strong>Effective date:</strong> 12 December 2026</p>
-        
+        <h1>Privacy Policy for MAGNUS</h1>
+        <p><strong>App:</strong> MAGNUS — Beyond Calculation<br>
+        <strong>Package:</strong> com.cartoniq.magnus<br>
+        <strong>Developer:</strong> Mohd Arsh, CartonIQ, New Delhi, India<br>
+        <strong>Contact:</strong> <a href="mailto:cartoniq.business@gmail.com">cartoniq.business@gmail.com</a><br>
+        <strong>Website:</strong> <a href="https://cartoniq.runs-at.dev">https://cartoniq.runs-at.dev</a><br>
+        <strong>Effective date:</strong> 12 December 2026<br>
+        <strong>Last updated:</strong> 12 December 2026</p>
+
+        <p>MAGNUS is a calculator and learning toolbox for Android. This policy explains what information the app uses, where it goes, and the choices you have. By using MAGNUS you agree to this policy.</p>
+
         <div class="short-summary">
-            In short: MAGNUS is a 100% offline calculator and math engine. We do not collect, store, transmit, or sell any of your personal data. Everything you do in the app stays on your device.
+            <strong>The short version:</strong><br>
+            • MAGNUS has no accounts, no sign-in and no developer server. I do not receive your data.<br>
+            • Your calculations, notebook, formulas, settings, assistant memory and chat stay on your phone.<br>
+            • The assistant and OCR scanner run on your device. Nothing you type or scan is sent to me or to an AI service.<br>
+            • The app shows one small banner ad (Google AdMob) on the Home screen when you are online. AdMob may collect some device information to serve ads (see section 5).<br>
+            • The app asks for no Camera, Contacts, Location, Microphone or Storage permission.
         </div>
 
-        <h2>1. Information We Collect</h2>
-        <p><strong>None.</strong> MAGNUS does not require an account, does not ask for your name, email, or phone number, and does not have access to your internet connection. We do not use any analytics, trackers, or crash-reporting tools. We do not collect your location, contacts, photos, or files.</p>
+        <h2>1. Information that stays on your device</h2>
+        <p>MAGNUS saves the following locally on your phone so the app works the way you expect:</p>
+        <ul>
+            <li><strong>History and notebook:</strong> calculations you run and notes you save.</li>
+            <li><strong>My Formulas:</strong> formulas you create.</li>
+            <li><strong>Settings:</strong> theme, accent colour, number format, favourites and recently used tools.</li>
+            <li><strong>Ask MAGNUS assistant:</strong> your chat history and the memories you teach it. The assistant retrieves what you saved. It does not train or change any AI model, and it does not send your messages anywhere.</li>
+            <li><strong>Saved currency rates:</strong> the last rates fetched, so the converter works offline.</li>
+        </ul>
+        <p>I do not have access to this information. Cloud backup is turned off for the app.</p>
 
-        <h2>2. How Your Data is Stored</h2>
-        <p>Any data you generate inside MAGNUS (such as your calculation history, saved formulas, or custom notes) is stored locally in the app's private storage on your device. We have no access to this data, and it is never uploaded to any server.</p>
+        <h2>2. Photos and the OCR scanner</h2>
+        <p>The scanner can read text from a photo you take or choose from your gallery. The photo is opened through Android's own camera or photo picker, so MAGNUS does not need Camera or Storage permission. Text recognition runs on your device using Google ML Kit's on-device text recognition. The image and the recognised text are not uploaded by MAGNUS.</p>
 
-        <h2>3. Third-Party Services</h2>
-        <p>MAGNUS does not use any third-party SDKs, advertising networks (like AdMob), or cloud services. The app is completely self-contained.</p>
+        <h2>3. Internet use</h2>
+        <p>MAGNUS works offline for almost everything. It uses the internet for only two things:</p>
+        <ol>
+            <li><strong>Live currency rates.</strong> When you open the currency converter, the app requests daily reference rates from the public service <code>open.er-api.com</code> (ExchangeRate-API). The request contains no personal information, but, as with any internet request, the service can see your IP address.</li>
+            <li><strong>Banner ads</strong> from Google AdMob (see section 4).</li>
+        </ol>
 
-        <h2>4. Permissions</h2>
-        <p>MAGNUS requests minimal or no permissions. If the app allows you to export a file (such as a formula list) to your phone, it may use Android's built-in file picker, but we do not read or store your files anywhere else.</p>
+        <h2>4. Advertising (Google AdMob)</h2>
+        <p>MAGNUS uses the Google Mobile Ads SDK (AdMob) to show one banner ad on the Home screen. Google acts as an independent party for this. To select, deliver and measure ads, and to prevent fraud, the SDK may collect and use information such as:</p>
+        <ul>
+            <li>your device's advertising ID, IP address and approximate location derived from it,</li>
+            <li>device and software details (model, operating system version, language, screen size),</li>
+            <li>app and ad interaction information (for example, whether an ad was shown or tapped),</li>
+            <li>other identifiers and cookies as described in Google's documentation.</li>
+        </ul>
+        <p>MAGNUS itself does not pass your calculations, notes, formulas, chat or assistant memory to AdMob. Ads may be personalised or non-personalised depending on your device settings and where you live. You can limit ad personalisation or reset your advertising ID in your Android settings (<strong>Settings → Privacy → Ads</strong>).</p>
+        <p>More about how Google handles this information: <a href="https://policies.google.com/technologies/partner-sites" target="_blank">How Google uses information</a> and <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</p>
 
-        <h2>5. Data Deletion</h2>
-        <p>Because we do not collect any of your data, there is nothing for us to delete on a server. If you want to delete your local calculation history and app data, you can simply clear the app's storage in your Android Settings or uninstall the app from your device.</p>
+        <h2>5. What MAGNUS does not do</h2>
+        <ul>
+            <li>It does not require an account or ask for your name, email or phone number.</li>
+            <li>It does not use analytics or crash-reporting services.</li>
+            <li>It does not sell your personal information.</li>
+            <li>It does not track your location.</li>
+            <li>It does not read your contacts, messages, call history or files.</li>
+        </ul>
 
-        <h2>6. Children's Privacy</h2>
-        <p>MAGNUS is a calculator app safe for all ages. We do not knowingly collect any personal information from anyone, including children under the age of 13.</p>
+        <h2>6. Contacting me by email</h2>
+        <p>If you email me, I will receive your email address and the message you send. I use it only to reply and will not share it. The Contact buttons in Settings open your own email app; nothing is sent until you send it yourself.</p>
 
-        <h2>7. Changes to This Policy</h2>
-        <p>If we ever update this policy (for example, if we add a new feature that requires internet access in the future), we will update this page and the effective date. We encourage you to check this page occasionally.</p>
+        <h2>7. Your choices and control</h2>
+        <ul>
+            <li><strong>View or delete assistant memories and chat:</strong> Ask MAGNUS (inside the Solver tool) lets you forget memories one by one or clear the chat. Settings has "Clear memories" and "Clear chat".</li>
+            <li><strong>Delete everything:</strong> Settings → Delete My Data removes your history, notebook, formulas, settings, saved currency rates and assistant memory from the phone.</li>
+            <li><strong>Ads:</strong> limit ad personalisation or reset your advertising ID in Android settings.</li>
+            <li>Because I do not hold your data, I cannot look up, export or delete it for you. Everything is under your control on your device.</li>
+        </ul>
 
-        <h2>8. Contact Us</h2>
-        <p>If you have any questions about this privacy policy or the app, please contact the developer:<br>
-        <strong>Email:</strong> <a href="mailto:cartoniq.business@gmail.com">cartoniq.business@gmail.com</a><br>
-        <strong>Website:</strong> <a href="https://cartoniq.runs-at.dev">https://cartoniq.runs-at.dev</a></p>
+        <h2>8. Data retention and security</h2>
+        <p>Data stored by MAGNUS stays on your device until you delete it or uninstall the app. The app does not create accounts or upload your data. Keep your phone protected with a screen lock and updates.</p>
+
+        <h2>9. Children's privacy</h2>
+        <p>MAGNUS is a general-audience calculator and is not directed at children under 13. I do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, contact me and I will help.</p>
+
+        <h2>10. International users and legal basis</h2>
+        <p>I am based in India. MAGNUS is available worldwide. Depending on where you live, you may have rights to access, correct, delete or object to the processing of your personal data. For data handled by Google AdMob, please use Google's tools or contact Google. You can also contact me at the email above with any request.</p>
+
+        <h2>11. Third-party services</h2>
+        <table>
+            <tr><th>Service</th><th>What for</th><th>Policy</th></tr>
+            <tr><td>Google Mobile Ads SDK (AdMob)</td><td>Banner ad on Home</td><td><a href="https://policies.google.com/privacy" target="_blank">Link</a></td></tr>
+            <tr><td>Google ML Kit text recognition</td><td>On-device OCR scanner</td><td><a href="https://policies.google.com/privacy" target="_blank">Link</a></td></tr>
+            <tr><td>ExchangeRate-API</td><td>Live currency rates</td><td><a href="https://www.exchangerate-api.com" target="_blank">Link</a></td></tr>
+        </table>
+
+        <h2>12. Changes to this policy</h2>
+        <p>I may update this policy when the app changes. The "Last updated" date at the top shows the latest version, and the current policy is always available at <a href="https://cartoniq.runs-at.dev/Magnus_Privacy/">https://cartoniq.runs-at.dev/Magnus_Privacy/</a>. Material changes will also be noted in the app's release notes.</p>
+
+        <h2>13. Contact</h2>
+        <p><strong>Mohd Arsh, Founder & Independent Android Developer</strong><br>
+        CartonIQ, New Delhi, India<br>
+        Email: <a href="mailto:cartoniq.business@gmail.com">cartoniq.business@gmail.com</a><br>
+        Website: <a href="https://cartoniq.runs-at.dev">https://cartoniq.runs-at.dev</a></p>
 
         <div class="footer">
             &copy; CartoniQ. MAGNUS is built entirely on a mobile phone by Mohd Arsh.
