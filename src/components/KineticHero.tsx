@@ -69,7 +69,7 @@ export const KineticHero: React.FC<KineticHeroProps> = ({ reducedMotion, onExplo
         {/* Giant CartonIQ Title with 2D perspective / shift */}
         <div className="relative select-none">
           <h1 
-            className="text-[14vw] sm:text-[12vw] md:text-[11vw] font-black tracking-tighter leading-[0.88] font-display text-white transition-transform duration-200 ease-out w-full text-center"
+            className="text-[11vw] sm:text-[12vw] md:text-[11vw] font-black tracking-tighter leading-[0.88] font-display text-white transition-transform duration-200 ease-out w-full text-center"
             style={{
               transform: reducedMotion ? 'none' : `translate3d(${mousePos.x * 0.4}px, ${mousePos.y * 0.4}px, 0)`
             }}
@@ -80,7 +80,7 @@ export const KineticHero: React.FC<KineticHeroProps> = ({ reducedMotion, onExplo
 
           {/* Ghost outline layered underneath */}
           <div 
-            className="absolute -top-1 -left-1 text-[14vw] sm:text-[12vw] md:text-[11vw] font-black tracking-tighter leading-[0.88] font-display text-transparent select-none pointer-events-none hidden md:block opacity-20 w-full text-center"
+            className="absolute -top-1 -left-1 text-[11vw] sm:text-[12vw] md:text-[11vw] font-black tracking-tighter leading-[0.88] font-display text-transparent select-none pointer-events-none hidden md:block opacity-20 w-full text-center"
             style={{
               WebkitTextStroke: '1px #ff0033',
               transform: reducedMotion ? 'none' : `translate3d(${mousePos.x * -0.5}px, ${mousePos.y * -0.5}px, 0)`
